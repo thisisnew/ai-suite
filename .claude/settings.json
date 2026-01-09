@@ -1,0 +1,13 @@
+{
+  "hooks": {},
+  "allowedTools": [
+    "Bash(mkdir -p .claude/workspace/*)",
+    "Bash(rm -rf .claude/workspace/*)",
+    "Write(.claude/workspace/**)",
+    "Edit(.claude/workspace/**)",
+    "Bash(git stash:*)",
+    "Bash(git fetch:*)",
+    "Bash(git checkout:*)",
+    "Bash(git checkout -b:*)"
+  ]
+}
