@@ -1,0 +1,12 @@
+# 하위 프로젝트 심볼릭 링크 (각 개발자마다 다름)
+projects/
+
+# 프로젝트 설정 파일 (로컬 경로 포함)
+.project-config
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
