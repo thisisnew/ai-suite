@@ -20,7 +20,7 @@ description: 커밋 & PR 생성
 git add .
 git commit -m "{prefix}: [IBS-{번호}] {설명}
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
+Generated with [Claude Code](https://claude.com/claude-code)
 
 Co-Authored-By: Claude <noreply@anthropic.com>"
 ```
@@ -45,7 +45,7 @@ gh pr create \
 - [ ] 단위 테스트 통과
 - [ ] 빌드 성공
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
+Generated with [Claude Code](https://claude.com/claude-code)
 EOF
 )"
 ```
@@ -55,14 +55,14 @@ EOF
 ```
 [빌드/테스트/커밋/PR 완료]
 
-✅ ./gradlew clean build 성공
-✅ {N}개 테스트 PASSED
+./gradlew clean build 성공
+{N}개 테스트 PASSED
 
-✅ 커밋 완료
+커밋 완료
    {prefix}: [IBS-{번호}] {설명}
 
-✅ PR 생성 완료
-   🔗 https://github.com/.../pull/{번호}
+PR 생성 완료
+   https://github.com/.../pull/{번호}
 
    - Base: pr/IBS-{번호}
    - Head: feature/IBS-{번호}
@@ -92,7 +92,7 @@ x. 나가기
 ```
 {prefix}: [IBS-{번호}] {설명}
 
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
+Generated with [Claude Code](https://claude.com/claude-code)
 
 Co-Authored-By: Claude <noreply@anthropic.com>
 ```
@@ -102,7 +102,7 @@ Co-Authored-By: Claude <noreply@anthropic.com>
 ## 빌드 실패 시
 
 ```
-❌ 빌드 실패
+빌드 실패
 
 [에러 내용]
 {에러 메시지}
@@ -135,9 +135,9 @@ x. 나가기
 ### 1. 지식 요약
 
 ```
-🎉 작업 완료!
+작업 완료!
 
-📚 이번에 축적된 지식:
+이번에 축적된 지식:
 - glossary.md: {새 용어들}
 - business-rules.md: {새 규칙들}
 - patterns.md: {새 패턴들}
@@ -172,7 +172,7 @@ mcp__mcp-atlassian__jira_update_issue
 - `/compact` 실행하여 컨텍스트 정리
 
 ```
-💾 진행 상황 저장했습니다.
+진행 상황 저장했습니다.
 
 PR: {PR URL}
 상태: PR 생성됨
