@@ -4,11 +4,10 @@
 
 ---------------------------------------
 1. [프로젝트 목적](#프로젝트-목적)
-2. [담당부서 및 연락처](#담당부서-및-연락처)
-3. [설치 및 실행 방법](#설치-및-실행-방법)
-4. [프로젝트 연결](#프로젝트-연결)
-5. [Claude와 바이브 코딩](#claude와-바이브-코딩)
-6. [Git 운영 전략](#git-운영-전략)
+2. [설치 및 실행 방법](#설치-및-실행-방법)
+3. [프로젝트 연결](#프로젝트-연결)
+4. [Claude와 바이브 코딩](#claude와-바이브-코딩)
+5. [Git 운영 전략](#git-운영-전략)
 ---------------------------------------
 
 ## 프로젝트 목적
@@ -16,19 +15,14 @@
 - 심볼릭 링크를 통해 분산된 프로젝트들을 하나의 워크스페이스에서 관리할 수 있습니다.
 - Claude AI를 활용한 바이브 코딩 시, 여러 프로젝트를 동시에 넘나들며 작업할 수 있는 환경을 제공합니다.
 
-## 담당부서 및 연락처
-
-### 팀명: 입고프로덕트
-### 문의채널: [product_org_입고프로덕트](https://marketkurly.slack.com/archives/C04QC8D6B3Q)
-
 ---------------------------------------
 
 ## 설치 및 실행 방법
 
 ### 1. 저장소 복제
 ```bash
-git clone git@github.com:thefarmersfront/inbound-ai-suite.git
-cd inbound-ai-suite
+git clone https://github.com/thisisnew/ai-suite.git
+cd ai-suite
 ```
 
 ### 2. 프로젝트 연결 스크립트 실행
@@ -55,7 +49,7 @@ cd inbound-ai-suite
 
 ### 구조
 ```
-inbound-ai-suite/
+ai-suite/
 ├── setup.sh              # 프로젝트 링크 설정 스크립트
 ├── CLAUDE.md             # Claude AI 작업 가이드
 ├── README.md
